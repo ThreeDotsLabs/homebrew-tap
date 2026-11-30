@@ -1,6 +1,6 @@
 cask "bento" do
-  version "0.1.5"
-  sha256 "577163e0a111d2d4d372399b96262b873afa1f4567f586d028bbf911bf303241"
+  version "0.1.6"
+  sha256 "3b708fcead7d09117b3e6ca63f3c5aeafe76181d080203b3ae07be7c1a147ca8"
 
   url "https://github.com/ThreeDotsLabs/homebrew-tap/releases/download/v#{version}/Bento-#{version}-arm64.zip"
   name "Bento"
