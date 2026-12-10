@@ -1,6 +1,6 @@
 cask "bento" do
-  version "0.1.6"
-  sha256 "3b708fcead7d09117b3e6ca63f3c5aeafe76181d080203b3ae07be7c1a147ca8"
+  version "0.1.7"
+  sha256 "48a6f58fa2897e6184ddc723c5f507f0c35973dc7cf4ad654cc2b665c9f31ecf"
 
   url "https://github.com/ThreeDotsLabs/homebrew-tap/releases/download/v#{version}/Bento-#{version}-arm64.zip"
   name "Bento"
@@ -15,11 +15,6 @@ cask "bento" do
 
   # No auto_updates: bento's Update button runs brew upgrade, which
   # skips casks that say they update themselves.
-  # TODO: sign with a Developer ID and notarize, then drop this step.
-  # The app is not notarized, so Gatekeeper would refuse the download.
-  postflight_steps do
-    run "/usr/bin/xattr", args: ["-rd", "com.apple.quarantine", "{{appdir}}/Bento.app"]
-  end
 
   zap trash: "~/Library/Logs/bento"
 
