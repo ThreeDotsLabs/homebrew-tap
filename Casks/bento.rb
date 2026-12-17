@@ -1,11 +1,11 @@
 cask "bento" do
-  version "0.1.8"
-  sha256 "466f6a09d6486065ff3469b442149a5df97632a389bafe0c50db43757b2a624b"
+  version "0.2.0"
+  sha256 "b39d25e7c78383fbceca22a34c5c6590e1a4cbfc7e647c0960a210f2a8a5a17f"
 
-  url "https://github.com/ThreeDotsLabs/homebrew-tap/releases/download/v#{version}/Bento-#{version}-arm64.zip"
+  url "https://bento.threedots.tech/dl/v#{version}/Bento-#{version}-arm64.zip"
   name "Bento"
   desc "Run coding agents side by side"
-  homepage "https://github.com/ThreeDotsLabs/homebrew-tap"
+  homepage "https://bento.threedots.tech"
 
   depends_on arch: :arm64
   depends_on macos: :monterey
