@@ -1,6 +1,6 @@
 cask "bento" do
-  version "0.2.5"
-  sha256 "12e21cb2d37ece8d90ca5f070d840b7292a1226cc58b2bab17dacf188eda6db0"
+  version "0.2.6"
+  sha256 "8325420995527c25ac6eee0d6b7a109911c18c3c02861b1435d6b636dcef2f36"
 
   url "https://bento.threedots.tech/dl/v#{version}/Bento-#{version}-arm64.zip"
   name "Bento"
